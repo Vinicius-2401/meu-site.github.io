@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Cabin:ital,wght@0,400..700;1,400..700&family=Orbitron:wght@400..900&family=Righteous&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Cabin:ital,wght@0,400..700;1,400..700&family=Orbitron:wght@400..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    text-decoration: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-size: 100%;
+    background:linear-gradient(68.15deg, #2f2325 16.62%, #8e5d52 85.61%) ;
+}
+.cabecalho{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+}
+.logo-cabecalho{
+    height: 100px;
+    
+}
+
+.menu-cabecalho{
+    display: flex;
+    gap:52px;
+}
+
+.menu-cabecalho-item{
+    color: aliceblue;
+    font-family: 'Cabin', sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+#home{
+    color: aliceblue;
+    font-family: 'Cabin', sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    text-decoration: none;
+    border-bottom: 2px solid white;
+    padding: 2px;
+}
+
+.conteudo{
+    margin-bottom: 38px;
+    border-top: 0.3px solid white;
+}
+.conteudo-principal{
+    display: flex;
+    flex: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 28px;
+}
+
+.conteudo-principal-escrito{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.conteudo-principal-escrito-titulo{
+    font-family: 'Righteous', cursive;
+    color: white;
+    font-weight: 400;
+    font-size: 64px;
+}
+
+.conteudo-principal-escrito-subtitulo{
+    font-family: 'Cabin', sans-serif;
+    color: white;
+    font-weight: 400;
+    font-size: 32px;
+}
+
+.conteudo-principal-botao{
+    background-color: bisque;
+    border-radius: 10px;
+    color: brown;
+    font-family: 'Cabin', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    height: 60px;
+    width: 130px;
+    border: none;
+    box-shadow: 4px 5px 4px rgba(0,0,0,0.25);
+    transition: background-color 3s ease,tranform 6s ease;
+}
+.conteudo-principal-botao:hover{
+    background-color: rgb(236, 161, 100);
+    transform: scale(1.05);
+
+}
+
+.conteudo-principal-imagem{
+    height: 500px;
+    image-rendering: pixelated;
+}
+
+.conteudo-secundario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:24px;
+    margin-top: 48px;
+}
+.conteudo-secundario-titulo{
+    border-top: 0.3px solid white;
+    padding-top: 44px;
+    color: white;
+    font-size: 24px;
+    font-family: 'Cabin', sans-serif;
+    margin-bottom: 16px;
+
+}
+
+.conteudo-secundario-infos{
+    color: white;
+    font-family: 'Cabin', sans-serif;
+    font-weight: 300;
+}
+
+.rodape{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+.rodape-infos-whatsap{
+    color: white;
+    font-family: 'Cabin', sans-serif;
+    border-top: 0.3px solid white;
+    padding-top: 30px;
+    font-weight: 400;
+}
+
+.rodape-infos-redes{
+    color: white;
+    font-family: 'Cabin', sans-serif;
+    font-weight: 300;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background-color:black;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: rgb(245, 228, 209);
+    border-radius: 10px;
+}

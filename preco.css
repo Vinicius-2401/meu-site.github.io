@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Cabin:ital,wght@0,400..700;1,400..700&family=Orbitron:wght@400..900&family=Righteous&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Cabin:ital,wght@0,400..700;1,400..700&family=Orbitron:wght@400..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: aliceblue) ;
+}
+
+.cabecalho{
+    background:linear-gradient(180deg, #1e1c1b, #3b3530) ;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+}
+ .cabecalho-imagem{
+    height: 57px;
+    padding-right: 350px;
+ }
+
+ .cabecalho-menu{
+    display: flex;
+    gap: 52px;
+ }
+ 
+ .cabecalho-menu-item{
+    color:white;
+    font-family: "Cabin",  sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+#cabecalho-menu-preco{
+    color:white;
+    font-family: "Cabin",  sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+}
+
+main{
+    background: linear-gradient(to bottom right, #1c1a19 0%, #614632 35%, #ae734b 70%, #d49f7a 100%);
+}
+
+.conteudo-principal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+
+.tabela-preco{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 30px;
+    padding-top: 50px;
+    width: 1000px;
+    height: 400px;
+    background: linear-gradient(to bottom right, #1c1a19 0%, #614632 35%, #ae734b 70%, #d49f7a 100%);
+    box-shadow: -10px 10px 15px rgba(0,0,0,0.25);
+}
+ .tabela-titulo{
+    color: white;
+    font-family: 'Righteous', cursive;
+    font-weight: 400;
+    font-size: 40px;
+    padding: 15px;
+ }
+
+ .tabela-itens{
+    color: white;
+    font-family: 'Cabin', sans-serif;
+    font-weight: 300;
+    padding: 12px;
+    font-size: 22px;
+ }
+
+.ancora-botao{
+    padding: 12px;
+}
+
+ .botao{
+    background-color: rgb(250, 250, 166);
+    border-radius: 5px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    font-family: "Cabin",sans-serif;
+    font-size: 16px;
+    color: #1e1c1b;
+    box-shadow: 0 12px 15px black ;
+    transition: backgroud-color 4s,tranform 4s;
+ }
+
+ .botao:hover{
+    background-color:rgb(255, 253, 117) ;
+    transform: scale(1.2);
+ }
+
+ footer{
+    background-color: #1c1a19;
+ }
+
+ ::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background-color:black;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: rgb(245, 228, 209);
+    border-radius: 10px;
+}
